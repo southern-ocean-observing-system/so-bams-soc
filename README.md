@@ -8,3 +8,6 @@ All State of the Climate reports and climate assessments, both recent and older,
 
 ## Purpose of Repository
 To provide transparancy and access to code related to the Southern Ocean section of the SotC annual reports. This includes code to run particular analyses, or produce figures provided in the annual reports.
+
+## Contact
+SOOS Data Officer - data@soos.aq
