@@ -1,4 +1,4 @@
-# Southern Ocean (SO) Bulletin of the American Meteorological Society (BAMS) State of the Climate (SotC) Repository
+# Southern Ocean (SO) Bulletin of the American Meteorological Society (BAMS) State of the Climate (SoC) Repository
 Created and maintained by the Southern Ocean Observing System (SOOS)
 
 ## BAMS State of the Climate Report
